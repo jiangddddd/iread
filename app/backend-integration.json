@@ -1,0 +1,59 @@
+{
+  "chat_id": "1a259e84-65c2-8c2a-8000-09c39afd7256",
+  "contract": "backend-requirements.md",
+  "visibility_authorized": "public",
+  "stack": "FastAPI + PostgreSQL",
+  "user_decision": "keep_original_stack",
+  "stage": "local_full_stack_verified_public_deployment_blocked",
+  "version_id": "1a25a004-f8e2-8cdb-8000-0000c0d2a13e",
+  "deployment_url": "https://nrsiosmysoo44.kimi.site",
+  "website_id": "1a259fe8-fa62-8f2c-8000-00000b7cdd14",
+  "deployment_verified": false,
+  "frontend_integrated": true,
+  "frontend_integration_scope": "local_real_api_only",
+  "frontend_v2_4_contract": "reading-product-v2.4.md",
+  "frontend_v2_4_stage": "local_cold_start_and_dual_browser_context_verified",
+  "local_api_acceptance": {
+    "base_contract_checks": "62/62",
+    "v2_4_contract_checks": "39/39",
+    "frontend_api_contract_checks": "32/32",
+    "real_ui_dual_context_checks": "32/32",
+    "responsive_layout_checks": "48/48",
+    "routes_checked": 12,
+    "responsive_widths": [375, 768, 1024, 1440],
+    "production_build": "passed",
+    "eslint": "passed",
+    "production_localhost_api_absent": true,
+    "console_errors": 0,
+    "failed_requests_in_ui_flow": 0,
+    "cold_start_without_temporary_api_environment": "passed"
+  },
+  "required_environment": [
+    "Docker-compatible or equivalent Python hosting for public deployment",
+    "managed PostgreSQL for public deployment"
+  ],
+  "local_development": {
+    "postgresql_verified": true,
+    "postgresql_version": "19.0",
+    "database": "iread",
+    "database_ready": true,
+    "migration_head": "0003_sequence_bigint",
+    "docker_available": false,
+    "credentials_persisted": false,
+    "frontend_development_api": "http://127.0.0.1:8100",
+    "frontend_preview": "http://127.0.0.1:7100"
+  },
+  "public_deployment": {
+    "completed": false,
+    "backend_url_verified": false,
+    "frontend_public_url_verified": false,
+    "blockers": [
+      "Current Kimi runtime cannot execute this FastAPI service",
+      "No managed PostgreSQL is available for the public backend"
+    ]
+  },
+  "known_frontend_limit": "409 responses preserve local edits and show a conflict message; a full conflict comparison and merge UI is not implemented",
+  "diagnostic_version_id": "1a278374-51e2-8bfe-8000-00000a823ffd",
+  "diagnostic_version_published": false,
+  "last_error": "HTTP 412 CAExited on GET /api/health; current Kimi runtime cannot execute this FastAPI + PostgreSQL service"
+}

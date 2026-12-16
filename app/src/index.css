@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 105 14% 97%;
+    --foreground: 151 20% 16%;
+    --card: 100 20% 99%;
+    --card-foreground: 151 20% 16%;
+    --popover: 100 20% 99%;
+    --popover-foreground: 151 20% 16%;
+    --primary: 157 40% 24%;
+    --primary-foreground: 100 20% 98%;
+    --secondary: 120 12% 92%;
+    --secondary-foreground: 151 25% 23%;
+    --muted: 120 10% 93%;
+    --muted-foreground: 140 7% 42%;
+    --accent: 120 12% 92%;
+    --accent-foreground: 151 25% 23%;
+    --destructive: 8 55% 42%;
+    --destructive-foreground: 100 20% 98%;
+    --border: 120 10% 86%;
+    --input: 120 10% 86%;
+    --ring: 157 40% 30%;
+    --radius: 0.75rem;
+    --sidebar-background: 100 20% 99%;
+    --sidebar-foreground: 150 12% 28%;
+    --sidebar-primary: 157 40% 24%;
+    --sidebar-primary-foreground: 100 20% 98%;
+    --sidebar-accent: 120 12% 92%;
+    --sidebar-accent-foreground: 151 25% 23%;
+    --sidebar-border: 120 10% 86%;
+    --sidebar-ring: 157 40% 30%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    min-width: 320px;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    min-width: 320px;
+    min-height: 100dvh;
+    margin: 0;
+    overflow-x: hidden;
+    font-family: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button, a, input, textarea, select {
+    font: inherit;
+  }
+
+  :focus-visible {
+    outline: 2px solid #42725d;
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    color: #1e4031;
+    background: #dbe8bd;
+  }
+}
